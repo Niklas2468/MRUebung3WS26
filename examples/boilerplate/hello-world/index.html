@@ -38,7 +38,11 @@
       });
     </script>
 
-    <a-scene>
+    <a-scene
+      ar-hit-test="target: #objects;"
+      renderer="exposure: 1; toneMapping: ACESFilmic"
+      xr-mode-ui="XRMode: xr"
+    >
       <a-entity light="type: ambient; intensity: 0.4;"></a-entity>
       <a-entity light="type: directional;
                    castShadow: true;
